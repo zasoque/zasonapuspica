@@ -4,14 +4,11 @@
     <g transform="matrix(1,0,0,1,0,-595.050783)">
         <g id="K" transform="matrix(1,0,0,1,0,595.050783)">
             <rect x="0" y="0" width="512" height="512" style="fill:none;"/>
+            <g transform="matrix(1.018952,0,-0,2.346503,-4.851765,-1586.682438)">
+                <rect x="146.069" y="689.815" width="109.931" height="47.737" style="fill:none;stroke:black;stroke-width:27.64px;"/>
+            </g>
             <g transform="matrix(1.945432,0,0,1.945432,-209.890196,-207.49454)">
                 <circle cx="239.479" cy="238.248" r="57.578" style="fill:none;stroke:black;stroke-width:25.7px;"/>
-            </g>
-            <g transform="matrix(1.945432,0,0,1.945432,-242.030522,-242.030522)">
-                <path d="M256,256L256,198.422" style="fill:none;stroke:black;stroke-width:25.7px;"/>
-            </g>
-            <g transform="matrix(1.945432,0,0,1.945432,-354.044859,-354.044859)">
-                <path d="M256,256L256,198.422" style="fill:none;stroke:black;stroke-width:25.7px;"/>
             </g>
             <g transform="matrix(0,1.945432,-1.945432,0,754.030522,-242.030522)">
                 <path d="M256,256L256,198.422" style="fill:none;stroke:black;stroke-width:25.7px;"/>

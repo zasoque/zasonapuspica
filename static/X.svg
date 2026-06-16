@@ -7,13 +7,10 @@
             <g transform="matrix(1.945432,0,0,1.945432,352.109804,-207.49454)">
                 <circle cx="239.479" cy="238.248" r="57.578" style="fill:none;stroke:black;stroke-width:25.7px;"/>
             </g>
-            <g transform="matrix(1.945432,0,0,1.945432,319.969478,-242.030522)">
-                <path d="M256,256L256,198.422" style="fill:none;stroke:black;stroke-width:25.7px;"/>
+            <g transform="matrix(1.018952,0,-0,2.346503,557.148235,-1586.682438)">
+                <rect x="146.069" y="689.815" width="109.931" height="47.737" style="fill:none;stroke:black;stroke-width:27.64px;"/>
             </g>
             <g transform="matrix(0,1.945432,-1.945432,0,1428.044859,-242.030522)">
-                <path d="M256,256L256,198.422" style="fill:none;stroke:black;stroke-width:25.7px;"/>
-            </g>
-            <g transform="matrix(1.945432,0,0,1.945432,207.955141,-354.044859)">
                 <path d="M256,256L256,198.422" style="fill:none;stroke:black;stroke-width:25.7px;"/>
             </g>
         </g>

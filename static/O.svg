@@ -6,9 +6,6 @@
         <g transform="matrix(1.945432,0,0,1.945432,-209.890196,-207.49454)">
             <circle cx="239.479" cy="238.248" r="57.578" style="fill:none;stroke:black;stroke-width:25.7px;"/>
         </g>
-        <g transform="matrix(1.945432,0,0,1.945432,-242.030522,-242.030522)">
-            <path d="M256,256L256,198.422" style="fill:none;stroke:black;stroke-width:25.7px;"/>
-        </g>
         <g transform="matrix(0,1.945432,-1.945432,0,754.030522,-242.030522)">
             <path d="M256,256L256,198.422" style="fill:none;stroke:black;stroke-width:25.7px;"/>
         </g>
